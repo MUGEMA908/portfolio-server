@@ -39,15 +39,7 @@ const JWT_SECRET     = process.env.JWT_SECRET     || 'niyonsaba_eugene_secret_20
 
 // ── Middleware ───────────────────────────────────────────────
 app.use(cors({
-  origin: [
-    'http://localhost:5500',
-    'http://127.0.0.1:5500',
-    'http://localhost:3000',
-    'http://127.0.0.1:3000',
-    // Add your Netlify URL here when deployed:
-    // 'https://niyonsaba-eugene.netlify.app'
-  ],
-  credentials: true
+  origin: '*'
 }));
 
 app.use(express.json());
